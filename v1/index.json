@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "title": "ERA5 monthly means, 1° box averages",
+ "source": "ERA5 (Hersbach et al. 2020) monthly means, NSF NCAR GDEX dataset d633001; contains modified Copernicus Climate Change Service information",
+ "grid": {
+  "nlat": 181,
+  "nlon": 360,
+  "lat0": 90,
+  "dlat": -1,
+  "lon0": 0,
+  "dlon": 1
+ },
+ "years": [
+  1979,
+  2022
+ ],
+ "clim": [
+  1991,
+  2020
+ ],
+ "encoding": "int16, row-delta along longitude, byte-shuffled, gzip; value = q*step + offset; q=-32768 missing",
+ "vectors": {
+  "10m": [
+   "u10",
+   "v10"
+  ],
+  "850": [
+   "u850",
+   "v850"
+  ],
+  "200": [
+   "u200",
+   "v200"
+  ]
+ },
+ "vars": {
+  "precip": {
+   "label": {
+    "en": "Precipitation",
+    "es": "Precipitación"
+   },
+   "group": "Surface",
+   "units": "mm/day",
+   "step": 0.05,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "rain",
+   "anomCmap": "BrBG",
+   "diverging": false,
+   "range": [
+    0.029,
+    10.95
+   ],
+   "anomRange": [
+    -4.322,
+    4.322
+   ]
+  },
+  "olr": {
+   "label": {
+    "en": "Outgoing longwave radiation (OLR)",
+    "es": "Radiación de onda larga saliente (OLR)"
+   },
+   "group": "Surface",
+   "units": "W m⁻²",
+   "step": 0.2,
+   "offset": 200,
+   "climStdOffset": 0,
+   "cmap": "olr",
+   "anomCmap": "BrBG_r",
+   "diverging": false,
+   "range": [
+    166.925,
+    296.77
+   ],
+   "anomRange": [
+    -22.388,
+    22.388
+   ]
+  },
+  "sst": {
+   "label": {
+    "en": "Sea-surface temperature",
+    "es": "Temperatura superficial del mar"
+   },
+   "group": "Surface",
+   "units": "°C",
+   "step": 0.05,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "thermal",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    -1.69,
+    29.648
+   ],
+   "anomRange": [
+    -1.666,
+    1.666
+   ]
+  },
+  "t2m": {
+   "label": {
+    "en": "2-m temperature",
+    "es": "Temperatura a 2 m"
+   },
+   "group": "Surface",
+   "units": "°C",
+   "step": 0.05,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "thermal",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    -29.179,
+    29.215
+   ],
+   "anomRange": [
+    -5.224,
+    5.224
+   ]
+  },
+  "msl": {
+   "label": {
+    "en": "Mean sea-level pressure",
+    "es": "Presión a nivel del mar"
+   },
+   "group": "Surface",
+   "units": "hPa",
+   "step": 0.1,
+   "offset": 1000,
+   "climStdOffset": 0,
+   "cmap": "cividis",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    984.36,
+    1023.153
+   ],
+   "anomRange": [
+    -11.006,
+    11.006
+   ]
+  },
+  "tcwv": {
+   "label": {
+    "en": "Total column water vapour",
+    "es": "Vapor de agua en la columna"
+   },
+   "group": "Surface",
+   "units": "mm",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "YlGnBu",
+   "anomCmap": "BrBG",
+   "diverging": false,
+   "range": [
+    1.438,
+    54.643
+   ],
+   "anomRange": [
+    -6.39,
+    6.39
+   ]
+  },
+  "cape": {
+   "label": {
+    "en": "CAPE",
+    "es": "CAPE"
+   },
+   "group": "Surface",
+   "units": "J kg⁻¹",
+   "step": 5,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "magma",
+   "anomCmap": "PuOr_r",
+   "diverging": false,
+   "range": [
+    0.341,
+    1157.541
+   ],
+   "anomRange": [
+    -295.567,
+    295.567
+   ]
+  },
+  "wspd10": {
+   "label": {
+    "en": "10-m wind speed",
+    "es": "Rapidez del viento a 10 m"
+   },
+   "group": "Surface",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "speed",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    1.419,
+    11.285
+   ],
+   "anomRange": [
+    -1.887,
+    1.887
+   ]
+  },
+  "u10": {
+   "label": {
+    "en": "10-m zonal wind",
+    "es": "Viento zonal a 10 m"
+   },
+   "group": "Surface",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -7.633,
+    7.633
+   ],
+   "anomRange": [
+    -3.836,
+    3.836
+   ]
+  },
+  "v10": {
+   "label": {
+    "en": "10-m meridional wind",
+    "es": "Viento meridional a 10 m"
+   },
+   "group": "Surface",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -5.444,
+    5.444
+   ],
+   "anomRange": [
+    -3.028,
+    3.028
+   ]
+  },
+  "u850": {
+   "label": {
+    "en": "850-hPa zonal wind",
+    "es": "Viento zonal en 850 hPa"
+   },
+   "group": "850 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -14.01,
+    14.01
+   ],
+   "anomRange": [
+    -5.806,
+    5.806
+   ]
+  },
+  "v850": {
+   "label": {
+    "en": "850-hPa meridional wind",
+    "es": "Viento meridional en 850 hPa"
+   },
+   "group": "850 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -4.441,
+    4.441
+   ],
+   "anomRange": [
+    -4.494,
+    4.494
+   ]
+  },
+  "wspd850": {
+   "label": {
+    "en": "850-hPa wind speed",
+    "es": "Rapidez del viento en 850 hPa"
+   },
+   "group": "850 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "speed",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    0.945,
+    14.24
+   ],
+   "anomRange": [
+    -4.957,
+    4.957
+   ]
+  },
+  "vo850": {
+   "label": {
+    "en": "850-hPa relative vorticity",
+    "es": "Vorticidad relativa en 850 hPa"
+   },
+   "group": "850 hPa",
+   "units": "10⁻⁵ s⁻¹",
+   "step": 0.02,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -2.185,
+    2.185
+   ],
+   "anomRange": [
+    -1.936,
+    1.936
+   ]
+  },
+  "r600": {
+   "label": {
+    "en": "600-hPa relative humidity",
+    "es": "Humedad relativa en 600 hPa"
+   },
+   "group": "Mid levels",
+   "units": "%",
+   "step": 0.2,
+   "offset": 50,
+   "climStdOffset": 0,
+   "cmap": "BrBG",
+   "anomCmap": "BrBG",
+   "diverging": false,
+   "range": [
+    10.852,
+    77.536
+   ],
+   "anomRange": [
+    -17.451,
+    17.451
+   ]
+  },
+  "w500": {
+   "label": {
+    "en": "500-hPa vertical velocity (ω, + = sinking)",
+    "es": "Velocidad vertical en 500 hPa (ω, + = descenso)"
+   },
+   "group": "Mid levels",
+   "units": "hPa/day",
+   "step": 0.5,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -67.427,
+    67.427
+   ],
+   "anomRange": [
+    -61.092,
+    61.092
+   ]
+  },
+  "z500": {
+   "label": {
+    "en": "500-hPa geopotential height",
+    "es": "Altura geopotencial en 500 hPa"
+   },
+   "group": "Mid levels",
+   "units": "m",
+   "step": 1,
+   "offset": 5500,
+   "climStdOffset": 0,
+   "cmap": "viridis",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    4975.649,
+    5887.288
+   ],
+   "anomRange": [
+    -126.382,
+    126.382
+   ]
+  },
+  "u200": {
+   "label": {
+    "en": "200-hPa zonal wind",
+    "es": "Viento zonal en 200 hPa"
+   },
+   "group": "200 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -45.543,
+    45.543
+   ],
+   "anomRange": [
+    -12.19,
+    12.19
+   ]
+  },
+  "v200": {
+   "label": {
+    "en": "200-hPa meridional wind",
+    "es": "Viento meridional en 200 hPa"
+   },
+   "group": "200 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "RdBu_r",
+   "anomCmap": "RdBu_r",
+   "diverging": true,
+   "range": [
+    -7.501,
+    7.501
+   ],
+   "anomRange": [
+    -9.274,
+    9.274
+   ]
+  },
+  "wspd200": {
+   "label": {
+    "en": "200-hPa wind speed",
+    "es": "Rapidez del viento en 200 hPa"
+   },
+   "group": "200 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "speed",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    3.748,
+    45.91
+   ],
+   "anomRange": [
+    -11.672,
+    11.672
+   ]
+  },
+  "shear": {
+   "label": {
+    "en": "Vertical wind shear (200−850 hPa)",
+    "es": "Cizalladura vertical del viento (200−850 hPa)"
+   },
+   "group": "200 hPa",
+   "units": "m s⁻¹",
+   "step": 0.1,
+   "offset": 0,
+   "climStdOffset": 0,
+   "cmap": "YlOrRd",
+   "anomCmap": "RdBu_r",
+   "diverging": false,
+   "range": [
+    4.32,
+    43.273
+   ],
+   "anomRange": [
+    -10.057,
+    10.057
+   ]
+  }
+ }
+}

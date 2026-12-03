@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -N era5web
+#PBS -A UPUR0020
+#PBS -q casper
+#PBS -l select=1:ncpus=36:mem=160GB
+#PBS -l walltime=04:00:00
+#PBS -j oe
+#PBS -o /glade/derecho/scratch/jocegue/era5_web/logs/era5web.log
+#
+# Builds the static ERA5 monthly-maps data for langosmon.github.io:
+#   1) make_cubes.py : 0.25° ERA5 monthly means on GLADE -> 1° cubes (float32)
+#   2) build_web.py  : cubes -> compact int16/gzip files + index.json
+# Output to copy home: /glade/derecho/scratch/jocegue/era5_web/site/v1
+module load conda
+conda activate npl-2025b
+cd /glade/work/jocegue/era5_web
+OUT=/glade/derecho/scratch/jocegue/era5_web
+date
+python -u tools/make_cubes.py --out "$OUT" --workers 32 || exit 1
+date
+python -u tools/build_web.py --cubes "$OUT/cubes" --out "$OUT/site" --workers 12 || exit 1
+date
+du -sh "$OUT/site/v1"
+echo "ERA5WEB_DONE"
